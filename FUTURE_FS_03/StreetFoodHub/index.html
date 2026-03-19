@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Street Food Hub</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2>Street Food Hub</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>Street Food Hub</h1>
+  <p>Taste the Best Street Food in Your City</p>
+  <button onclick="orderNow()">Order Now</button>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="menu">
+  <h2>Our Menu</h2>
+
+  <div class="cards">
+    <div class="card">
+      <img src="https://source.unsplash.com/300x200/?burger">
+      <p>🍔 Burger - ₹99</p>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/300x200/?pizza">
+      <p>🍕 Pizza - ₹199</p>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/300x200/?momos">
+      <p>🥟 Momos - ₹129</p>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/300x200/?cold-drink">
+      <p>🥤 Cold Drink - ₹49</p>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about">
+  <h2>About Us</h2>
+  <p>Street Food Hub ek local food place hai jahan fresh aur tasty street food milta hai affordable price me.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+  <p>📞 9876543210</p>
+  <p>📍 Mumbai, India</p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Street Food Hub | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
